@@ -1,0 +1,22 @@
+{
+  "title": "GitBook Demo",
+  "description": "Демонстрационный проект GitBook",
+  "author": "Demo Author",
+  "language": "ru",
+  "gitbook": "3.2.3",
+  "root": "./",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "theme-default",
+    "livereload"
+  ],
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": true
+    }
+  }
+}
+
